@@ -1,0 +1,11 @@
+name: WeatherMod
+version: '${version}'
+
+main: com.makssmef.weatherMod.WeatherMod
+api-version: '1.21.11'
+load: POSTWORLD
+
+commands:
+  weatherloc:
+    description: Set the city for weather synchronization
+    usage: /weatherloc <city>
